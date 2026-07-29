@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Logs
+logs/
+*.log
+
+# DBT
+astros_analytics/target/
+astros_analytics/dbt_packages/
+astros_analytics/logs/
+astros_analytics/.user.yml
+
+# ClickHouse data
+clickhouse-data/
+docker/clickhouse/data/
+docker/clickhouse/logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# DBT profiles (системная папка)
+.dbt/
+*.dbt/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+docker-compose.override.yml

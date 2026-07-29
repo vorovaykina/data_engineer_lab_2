@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: clickhouse
+    database: default
+    schema: default
+    tables:
+      - name: parsed_people
+        description: "Парсенные данные об астронавтах"
+        columns:
+          - name: craft
+            description: "Название корабля"
+          - name: name
+            description: "Имя астронавта"
+          - name: _inserted_at
+            description: "Время вставки"
